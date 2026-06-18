@@ -789,6 +789,7 @@ export const getVariants = query({
   returns: v.array(
     v.object({
       _id: v.id("geneticVariants"),
+      _creationTime: v.number(),
       profileId: v.id("genomicProfiles"),
       rsid: v.string(),
       genotype: v.string(),
@@ -842,6 +843,7 @@ export const getPrsCalculations = query({
   returns: v.array(
     v.object({
       _id: v.id("prsCalculations"),
+      _creationTime: v.number(),
       profileId: v.id("genomicProfiles"),
       trait: v.string(),
       score: v.number(),
