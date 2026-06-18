@@ -32,9 +32,9 @@ export function AiChat({ threadId: initialThreadId }: AiChatProps) {
   const [isSending, setIsSending] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [systemPrompt, setSystemPrompt] = useState(
-    "You are a helpful AI assistant."
+    "You are a specialized Genomic Research Co-Pilot. You help interpret genetic variants (e.g. rsID, genotypes), explain scientific literature from PubMed, ClinVar, OMIM, and PharmGKB, and map biochemical pathways (like methylation, sirtuins, cytochrome CYP liver enzymes). Always maintain strict scientific accuracy. Present information with structural evidence grading (A-E) and confidence ratings. Strictly avoid deterministic claims and make sure to highlight that genetics is correlational and lifestyle plays a major role. Never diagnose disease or prescribe treatments."
   );
-  const [threadTitle, setThreadTitle] = useState("New Chat");
+  const [threadTitle, setThreadTitle] = useState("Genomic Consultation");
   const scrollAreaRef = useRef<HTMLDivElement>(null);
 
   // Check if user is authenticated
@@ -168,8 +168,8 @@ export function AiChat({ threadId: initialThreadId }: AiChatProps) {
                 onClick={() => {
                   // Reset to create new chat mode
                   setSelectedThreadId(null);
-                  setThreadTitle("New Chat");
-                  setSystemPrompt("You are a helpful AI assistant.");
+                  setThreadTitle("Genomic Consultation");
+                  setSystemPrompt("You are a specialized Genomic Research Co-Pilot. You help interpret genetic variants (e.g. rsID, genotypes), explain scientific literature from PubMed, ClinVar, OMIM, and PharmGKB, and map biochemical pathways (like methylation, sirtuins, cytochrome CYP liver enzymes). Always maintain strict scientific accuracy. Present information with structural evidence grading (A-E) and confidence ratings. Strictly avoid deterministic claims and make sure to highlight that genetics is correlational and lifestyle plays a major role. Never diagnose disease or prescribe treatments.");
                 }}
               >
                 <Plus className="w-4 h-4 mr-2" />

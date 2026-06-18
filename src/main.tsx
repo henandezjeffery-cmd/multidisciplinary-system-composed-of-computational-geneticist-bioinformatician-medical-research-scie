@@ -15,6 +15,7 @@ import '@/index.css'
 import { AppLayout } from '@/components/layout/AppLayout'
 import { HomePage } from '@/pages/HomePage'
 import { AiChatPage } from '@/pages/AiChatPage'
+import { GenomicsPage } from '@/pages/GenomicsPage'
 
 const router = createBrowserRouter([
   {
@@ -23,6 +24,7 @@ const router = createBrowserRouter([
     children: [
       { path: "/", element: <HomePage /> },
       { path: "/ai-chat", element: <AiChatPage /> },
+      { path: "/genomics", element: <GenomicsPage /> },
     ],
   },
 ]);
